@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Dify Workflow Chatbot",
+  "description": "A chatbot application that visualizes the Dify workflow in real-time and displays chat responses with sources, based on a predefined flow.",
+  "requestFramePermissions": []
+}
